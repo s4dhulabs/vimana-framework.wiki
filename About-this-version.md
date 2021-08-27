@@ -1,10 +1,10 @@
-### About this Version
+
 
 Most of the features have been exhaustively tested for a long time against different scenarios and observed carefully, however, the tool has acquired a considerable size and complexity and therefore, there will certainly be some bugs not known at the moment. The known ones will be documented in issues. Feel free to contact us if you have suggestions, collaborations, or anything else related.
 
 Another point about this alpha version is that the main features (siddhis) are focused on Django framework with application running in the vast majority in homologation and/or production scenarios with DEBUG true. 
 
-**For the next releases**
+### For the next releases
 
 In addition to the general improvements in the entire framework structure and in the siddhis already available, there are other important points that are:
 

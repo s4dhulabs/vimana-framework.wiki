@@ -1,6 +1,6 @@
 The easiest way is through Docker image build script:
 ```
-sudo git clone https://github.com/s4dhul4bs/vimana-framework.git
+sudo git clone https://github.com/s4dhulabs/vimana-framework.git
 cd vimana-framework && sudo ./vmnf_build
 ```
 If the build runs smoothly, you will see the about screen (README image above)
@@ -8,7 +8,7 @@ If the build runs smoothly, you will see the about screen (README image above)
 If you prefer you can follow the same steps as the script manually to build the image:
 ```
 timedatectl set-ntp yes
-sudo git clone https://github.com/s4dhul4bs/vimana-framework.git
+sudo git clone https://github.com/s4dhulabs/vimana-framework.git
 cd vimana-framework
 sudo docker build --no-cache=true --network=host -t vimana_framework:alpha .
 ```
@@ -20,7 +20,7 @@ And the same image will be displayed.
 
 Of course, the framework can also be executed in the traditional way. directly by code (most stable way so far):
 ```
-sudo git clone https://github.com/s4dhul4bs/vimana-framework.git
+sudo git clone https://github.com/s4dhulabs/vimana-framework.git
 cd vimana-framework
 pip3 install -r requirements.txt
 python3 vimana.py 
